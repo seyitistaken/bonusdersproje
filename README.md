@@ -34,7 +34,7 @@ Claude (Anthropic), in the Claude chat app. It wrote the code, tests and levels.
 
 Example prompts:
 
-1. "bu benim bonus ders projem dosyayı oku anla ve yapabilceğinin en iyisini yap"
+1. "Bu benim bonus ders projem pdfi oku ve yapabileceğinin en iyisini yap."
    (with the assignment PDF attached; "Read this bonus course project and do your best.")
-2. TODO: add a follow-up prompt you actually used
-3. TODO: add another one
+2. A screenshot of the `pip install pygame` error on Python 3.15 (this led to using pygame-ce).
+3. "Oyunu nasıl deneyeceğim" ("How do I try the game?")
